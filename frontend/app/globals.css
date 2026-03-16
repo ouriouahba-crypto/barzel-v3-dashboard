@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #F4F6F9;
+  color: #0A1628;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root {
+  --navy:          #0A1628;
+  --navy-mid:      #1B3A5C;
+  --navy-light:    #2A4A6B;
+  --blue:          #1E5FA8;
+  --blue-mid:      #2E86D4;
+  --blue-pale:     #E8F1FA;
+  --gold:          #C9A84C;
+  --gold-light:    #F5EDD6;
+  --white:         #FFFFFF;
+  --bg:            #F4F6F9;
+  --bg-card:       #FFFFFF;
+  --border:        #D8E2EE;
+  --border-light:  #EEF1F6;
+  --text-primary:  #0A1628;
+  --text-secondary:#3D5470;
+  --text-muted:    #7A90A8;
+  --success:       #1A7A4A;
+  --danger:        #C0392B;
+  --amber:         #C9A84C;
+  --purple:        #6B3FA0;
+}
+
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
